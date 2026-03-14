@@ -1,1 +1,1 @@
-# kidu.github.io
+# kidug.github.io
